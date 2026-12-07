@@ -2,3 +2,4 @@ Application=BankingApp
 Version=1.0
 Environment=Development
 Developer=Student
+Feature=OnlineMoneyTransfer
