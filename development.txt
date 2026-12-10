@@ -1,3 +1,5 @@
 Application=BankingApp
 Branch=Development
 Feature=NewPaymentModule
+Feature=UPIPayment
+Status=Testing
